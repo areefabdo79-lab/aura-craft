@@ -1,0 +1,38 @@
+config_version=5
+
+[application]
+config/name="AURA CRAFT"
+run/main_scene="res://scenes/menu.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+config/description="Build Your Own World"
+config/version="0.1.0"
+config/identifier="com.auracraft.game"
+[autoload]
+GameConfig="*res://scripts/game_config.gd"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.48, 0.68, 0.88, 1)
+
+[input]
+move_forward={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":87)]}
+move_back={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":83)]}
+move_left={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":65)]}
+move_right={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":68)]}
+jump={"deadzone":0.2,"events":[Object(InputEventKey,"physical_keycode":32)]}
+
+
+[display/window]
+size/viewport_width=1280
+size/viewport_height=720
+size/window_width_override=960
+size/window_height_override=540
+stretch/mode="canvas_items"
+handheld/orientation=1
+

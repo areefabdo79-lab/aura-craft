@@ -1,0 +1,10 @@
+{
+  "name": "aura-craft-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AURA CRAFT world save API for Node.js hosting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
